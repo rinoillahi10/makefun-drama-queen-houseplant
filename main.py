@@ -8,8 +8,8 @@ houseplant to /output/entry.txt (1-140 chars, UTF-8).
 import os
 
 ENTRY = (
-    "I've started drafting my will: the pot goes to the cactus, "
-    "the sunlight to whoever waters me first."
+    "Day 11 without water: I've named the cactus my next of kin. "
+    "The fern gets nothing — it just stood there and watched."
 )
 
 
